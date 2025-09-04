@@ -1,0 +1,5 @@
+{
+  "status": "unpaid",
+  "message": "Website locked due to unpaid dues. Please contact support.",
+  "contact": "mailto:billing@youragency.com"
+}
